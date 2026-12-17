@@ -1,7 +1,7 @@
 # UART_FPGA
 UART makes the world a better place
 
-Prosjektet inneholder 11 filer
+Prosjektet inneholder 12 filer
 
 - 1 ESP32 testbenkfil
 
