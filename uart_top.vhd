@@ -68,7 +68,7 @@ begin
 
   reset <= not KEY(0);
 
-  -- GPIO(0) er ren inngang, GPIO(1) ren utgang
+  -- GPIO(0) er ren inngang, GPIO(1) ren utgang, Arduino-header IO0 og IO1 (PIN_AB5 og PIN_AB6)
   rx_line <= GPIO(0);
   GPIO(0) <= 'Z';
   GPIO(1) <= tx_line;
