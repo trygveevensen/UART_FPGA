@@ -1,2 +1,9 @@
 # UART_FPGA
 UART makes the world a better place
+
+Prosjektet inneholder 11 filer
+
+- 1 ESP32 testbenkfil
+
+- 6 filer for syntetisering på FPGA (ctrl.vhd, uart_rx.vhd, uart_tx.vhd, uart_pkg.vhd, uart_top.vhd og Design_proj.qsf)
+- 4 testbenk-filer for simulering (tb_uart_rx.vhd, tb_uart_tx.vhd, tb_uart_pkg.vhd, tb_uart_system.vhd)
